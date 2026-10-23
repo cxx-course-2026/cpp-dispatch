@@ -3,3 +3,5 @@ tz1 6 DSP-1 · черновик ТЗ
 cli1 4 DSP-1 · каркас CMake и dispatch --version
 tz2 5 DSP-2 · ТЗ, версия 2
 csv2 5 DSP-2 · файл заявок и dispatch count
+show3 6 DSP-3 · dispatch show
+val3 4 DSP-3 · проверка полей заявки
