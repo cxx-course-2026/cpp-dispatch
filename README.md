@@ -47,7 +47,7 @@ make update           # новые тикеты, письма и проверк�
 | [DSP-1](tickets/01-tz-and-skeleton.md) | 1 | черновик ТЗ по письму заказчика, каркас CMake, `dispatch --version` |
 | [DSP-2](tickets/02-tz-v2-count.md) | 2 | ТЗ версии 2 по ответам заказчика: этапы, приёмка, документация; формат файла заявок, `dispatch count` |
 | [DSP-3](tickets/03-request-show.md) | 3 | `struct Request`, разбор строки с проверкой всех полей, `ParseError`, `dispatch show` |
-| DSP-4 | 4 | `dispatch report` — таблица с выравниванием по символам UTF-8, `dispatch find` без учёта регистра |
+| [DSP-4](tickets/04-report-find.md) | 4 | `dispatch report` — таблица с выравниванием по символам UTF-8, `dispatch find` без учёта регистра |
 | DSP-5 | 5 | библиотека `dispatch_core` с заголовками `include/dispatch/`, свои модульные тесты |
 | DSP-6 | 6 | релиз 0.1: `dispatch check`, CHANGELOG, руководство оператора, сборка Release, тег `v0.1.0` |
 | DSP-7 | 7 | класс `Registry`: переходы состояний, атомарное сохранение; `assign`, `done`, `close`, `cancel` |
