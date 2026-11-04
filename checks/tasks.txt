@@ -7,3 +7,5 @@ show3 6 DSP-3 · dispatch show
 val3 4 DSP-3 · проверка полей заявки
 rep4 6 DSP-4 · отчёт директору
 find4 4 DSP-4 · поиск заявки
+lib5 6 DSP-5 · библиотека dispatch_core
+tst5 4 DSP-5 · свои тесты
