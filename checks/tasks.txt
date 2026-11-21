@@ -9,3 +9,5 @@ rep4 6 DSP-4 · отчёт директору
 find4 4 DSP-4 · поиск заявки
 lib5 6 DSP-5 · библиотека dispatch_core
 tst5 4 DSP-5 · свои тесты
+chk6 6 DSP-6 · dispatch check
+rel6 4 DSP-6 · журнал, руководство, релизная сборка, тег
