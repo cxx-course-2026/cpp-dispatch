@@ -50,7 +50,7 @@ make update           # новые тикеты, письма и проверк�
 | [DSP-4](tickets/04-report-find.md) | 4 | `dispatch report` — таблица с выравниванием по символам UTF-8, `dispatch find` без учёта регистра |
 | [DSP-5](tickets/05-library-tests.md) | 5 | библиотека `dispatch_core` с заголовками `include/dispatch/`, свои модульные тесты |
 | [DSP-6](tickets/06-release-0.1.md) | 6 | релиз 0.1: `dispatch check`, CHANGELOG, руководство оператора, сборка Release, тег `v0.1.0` |
-| DSP-7 | 7 | класс `Registry`: переходы состояний, атомарное сохранение; `assign`, `done`, `close`, `cancel` |
+| [DSP-7](tickets/07-registry.md) | 7 | класс `Registry`: переходы состояний, атомарное сохранение; `assign`, `done`, `close`, `cancel` |
 | DSP-8 | 8 | мастера, правила назначения — иерархия классов, очередь по срочности; `suggest`, `queue` |
 | DSP-9 | 9 | сроки по правилам инспекции на `std::chrono`, `dispatch stats`, 500 000 заявок за 3 секунды |
 | DSP-10 | 10 | окно `dispatch-gui` на Qt: таблица заявок в порядке очереди, подсветка аварийных, итог |

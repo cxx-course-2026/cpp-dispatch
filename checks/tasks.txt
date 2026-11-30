@@ -11,3 +11,5 @@ lib5 6 DSP-5 · библиотека dispatch_core
 tst5 4 DSP-5 · свои тесты
 chk6 6 DSP-6 · dispatch check
 rel6 4 DSP-6 · журнал, руководство, релизная сборка, тег
+reg7 6 DSP-7 · реестр и переходы состояний
+cli7 4 DSP-7 · команды assign, done, close, cancel
