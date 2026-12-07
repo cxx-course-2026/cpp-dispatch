@@ -52,7 +52,7 @@ make update           # новые тикеты, письма и проверк�
 | [DSP-6](tickets/06-release-0.1.md) | 6 | релиз 0.1: `dispatch check`, CHANGELOG, руководство оператора, сборка Release, тег `v0.1.0` |
 | [DSP-7](tickets/07-registry.md) | 7 | класс `Registry`: переходы состояний, атомарное сохранение; `assign`, `done`, `close`, `cancel` |
 | [DSP-8](tickets/08-policies-queue.md) | 8 | мастера, правила назначения — иерархия классов, очередь по срочности; `suggest`, `queue` |
-| DSP-9 | 9 | сроки по правилам инспекции на `std::chrono`, `dispatch stats`, 500 000 заявок за 3 секунды |
+| [DSP-9](tickets/09-sla-stats.md) | 9 | сроки по правилам инспекции на `std::chrono`, `dispatch stats`, 500 000 заявок за 3 секунды |
 | DSP-10 | 10 | окно `dispatch-gui` на Qt: таблица заявок в порядке очереди, подсветка аварийных, итог |
 | DSP-11 | 11 | форма новой заявки в Qt Designer, `Registry::add`, добавление из окна с сохранением |
 | DSP-12 | 12 | `RequestModel` и фильтр `QSortFilterProxyModel`, открытие из меню, график по дням на `QPainter` |
