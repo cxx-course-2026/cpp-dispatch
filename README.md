@@ -53,7 +53,7 @@ make update           # новые тикеты, письма и проверк�
 | [DSP-7](tickets/07-registry.md) | 7 | класс `Registry`: переходы состояний, атомарное сохранение; `assign`, `done`, `close`, `cancel` |
 | [DSP-8](tickets/08-policies-queue.md) | 8 | мастера, правила назначения — иерархия классов, очередь по срочности; `suggest`, `queue` |
 | [DSP-9](tickets/09-sla-stats.md) | 9 | сроки по правилам инспекции на `std::chrono`, `dispatch stats`, 500 000 заявок за 3 секунды |
-| DSP-10 | 10 | окно `dispatch-gui` на Qt: таблица заявок в порядке очереди, подсветка аварийных, итог |
+| [DSP-10](tickets/10-main-window.md) | 10 | окно `dispatch-gui` на Qt: таблица заявок в порядке очереди, подсветка аварийных, итог |
 | DSP-11 | 11 | форма новой заявки в Qt Designer, `Registry::add`, добавление из окна с сохранением |
 | DSP-12 | 12 | `RequestModel` и фильтр `QSortFilterProxyModel`, открытие из меню, график по дням на `QPainter` |
 | DSP-13 | 13 | clang-format и clang-tidy, Doxygen, описание по ГОСТ 19.402, импорт выгрузки на Python |
