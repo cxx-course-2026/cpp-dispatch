@@ -55,6 +55,6 @@ make update           # новые тикеты, письма и проверк�
 | [DSP-9](tickets/09-sla-stats.md) | 9 | сроки по правилам инспекции на `std::chrono`, `dispatch stats`, 500 000 заявок за 3 секунды |
 | [DSP-10](tickets/10-main-window.md) | 10 | окно `dispatch-gui` на Qt: таблица заявок в порядке очереди, подсветка аварийных, итог |
 | [DSP-11](tickets/11-new-request.md) | 11 | форма новой заявки в Qt Designer, `Registry::add`, добавление из окна с сохранением |
-| DSP-12 | 12 | `RequestModel` и фильтр `QSortFilterProxyModel`, открытие из меню, график по дням на `QPainter` |
+| [DSP-12](tickets/12-model-filter-chart.md) | 12 | `RequestModel` и фильтр `QSortFilterProxyModel`, открытие из меню, график по дням на `QPainter` |
 | DSP-13 | 13 | clang-format и clang-tidy, Doxygen, описание по ГОСТ 19.402, импорт выгрузки на Python |
 | DSP-14 | 14 | выпуск 1.0.0, протокол приёмки по ТЗ, отчёт, презентация, защита |
