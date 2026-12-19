@@ -57,4 +57,4 @@ make update           # новые тикеты, письма и проверк�
 | [DSP-11](tickets/11-new-request.md) | 11 | форма новой заявки в Qt Designer, `Registry::add`, добавление из окна с сохранением |
 | [DSP-12](tickets/12-model-filter-chart.md) | 12 | `RequestModel` и фильтр `QSortFilterProxyModel`, открытие из меню, график по дням на `QPainter` |
 | [DSP-13](tickets/13-style-docs-import.md) | 13 | clang-format и clang-tidy, Doxygen, описание по ГОСТ 19.402, импорт выгрузки на Python |
-| DSP-14 | 14 | выпуск 1.0.0, протокол приёмки по ТЗ, отчёт, презентация, защита |
+| [DSP-14](tickets/14-release-1.0.md) | 14 | выпуск 1.0.0, протокол приёмки по ТЗ, отчёт, презентация, защита |
